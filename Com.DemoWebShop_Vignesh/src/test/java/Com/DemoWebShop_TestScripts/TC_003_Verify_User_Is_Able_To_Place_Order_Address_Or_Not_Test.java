@@ -21,6 +21,7 @@ public class TC_003_Verify_User_Is_Able_To_Place_Order_Address_Or_Not_Test exten
 		homePage.getSearchBtn().click();
 		
 		Book_Page bookPage=new Book_Page(driver);
+		Thread.sleep(2000);
 		webDriverUtil.javaScriptClick(driver, bookPage.getAddToCartBtn());
 		bookPage.getShoppingCartBtn().click();
 		
