@@ -55,12 +55,12 @@ public class BaseTest {
 	public void beforeClass() throws IOException
 	{
 		System.out.println("Before Class");
-//		String browserName=fileutil.readDataFromPropertyFile("browserName");
-//		String url=fileutil.readDataFromPropertyFile("url");
+		String browserName=fileutil.readDataFromPropertyFile("browserName");
+		String url=fileutil.readDataFromPropertyFile("url");
 		
 		// to run only CMD like code (mvn test -DbroswerName=chrome -dbaseUrl=https://demowebshop.tricentis.com/)
-		String browserName = System.getProperty("browserName");
-		String url = System.getProperty("baseUrl");
+//		String browserName = System.getProperty("browserName");
+//		String url = System.getProperty("baseUrl");
 		
 		if (browserName.equalsIgnoreCase("chrome"))
 		{
